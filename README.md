@@ -1,7 +1,6 @@
 # Task Manager CLI
 
-A simple Command-Line Interface (CLI) application built using Node.js to demonstrate asynchronous programming with **fs/promises** and **async/await**.  
-This project was created for the "Pemrograman Web A" course (Week 10 Assignment).
+A simple Command-Line Interface (CLI) application built using Node.js to demonstrate asynchronous programming with **fs/promises** and **async/await**. This project was created for the "Pemrograman Web A" course (Week 10 Assignment).
 
 ## Features
 
